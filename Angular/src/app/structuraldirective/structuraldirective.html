@@ -1,0 +1,19 @@
+<h2>Structural Directive Example</h2>
+
+<!-- ngIf -->
+<div *ngIf="showMessage; else elseBlock">
+    <p>This is a message shown using *ngIf.</p>
+</div>
+<ng-template #elseBlock>
+    <p>This message is shown when showMessage is false.</p>
+</ng-template>
+
+<button (click)="toggleMessage()">Toggle Message</button>
+
+<hr>
+
+<!-- ngFor -->
+<h3>Fruit List</h3>
+<ul>
+    <li *ngFor="let fruit of fruits">{{ fruit }}</li>
+</ul>

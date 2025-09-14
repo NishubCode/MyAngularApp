@@ -1,0 +1,10 @@
+nav {
+    background: #ff5722;
+    padding: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 1rem;
+}

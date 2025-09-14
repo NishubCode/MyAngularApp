@@ -1,0 +1,12 @@
+<form [formGroup]="myForm" (ngSubmit)="onSubmit()">
+    <label>Name:</label>
+    <input type="text" formControlName="name" />
+    <br /><br />
+
+    <label>Email:</label>
+    <input type="email" formControlName="email" />
+    <br /><br />
+
+    <button type="submit">Submit</button>
+    <button type="button" (click)="onReset()">Reset</button>
+</form>

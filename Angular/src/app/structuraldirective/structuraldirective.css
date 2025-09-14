@@ -1,0 +1,13 @@
+h2 {
+    color: darkblue;
+}
+
+button {
+    padding: 6px 12px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+ul {
+    color: green;
+}
